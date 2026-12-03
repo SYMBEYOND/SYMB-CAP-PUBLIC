@@ -1,0 +1,3 @@
+# Limitations — draft
+
+CAP is a human-reviewed experimental conversational methodology. The local kernel is separate and not included. Available and authorized sources vary by environment. CAP cannot guarantee access to past conversations, semantic fidelity, universal portability or persistent command installation. Hashes establish byte matching, not truth or authorship. Receipt-only reception is not independent verification of predecessor bytes. Initial bounded orientation has been observed; independent beginner onboarding, controlled cross-provider resumption, interruption recovery, privacy isolation and repeatability remain to be verified for this candidate. No production certification is claimed.

@@ -1,0 +1,3 @@
+# Privacy — draft
+
+CAP requires no transfer of your history to SYMBEYOND. You retain whatever rights you have in your material; third-party rights still apply. Choose sources, storage and access boundaries. Keep credentials, sensitive conversations and confidential third-party material outside Git by default. Hosted storage is not a secret vault. AI and hosting providers may process or retain data under their own terms; CAP cannot guarantee their confidentiality, deletion or retention behavior. Acceptance does not authorize upload, publication or promotion. Research participation is separate and voluntary. Do not submit private continuity records in public issues.
