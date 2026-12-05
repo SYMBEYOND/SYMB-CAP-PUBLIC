@@ -2,9 +2,14 @@
 
 Copy only to your chosen private repository or local folder after review. Unknowns remain explicit. This is not an access grant.
 
-- Role: ATLAS
+- Role: Continuity Home (legacy ATLAS locator)
 - Owner / decision authority: [human]
-- Repository or local folder: [exact locator]
+- Provider: [GitHub / local folder / other authorized source]
+- Repository or local folder: [exact owner/name or path; any name you choose]
+- Ref/path: [branch or folder]
+- Read access: [verified by actual read / unavailable / unknown]
+- Allowed read scope: [topics and sources]
+- CAP behavior: consult this location read-only on every invocation; report access limitations and continue
 - Visibility: [verified private / local / unknown]
 - Allowed capture scope: [chosen topics and sources]
 - Excluded or protected lanes: [chosen]
