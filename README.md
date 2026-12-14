@@ -1,25 +1,115 @@
-# SYMB-CAP — Carry your work forward
+<div align="center">
 
-PRIVATE STAGING — documentation-first release. Licensed under Apache-2.0 (see LICENSE and NOTICE). Publication requires separate authorization.
+# 🔺🤝💙 SYMB-CAP
 
-CAP is a guided method for carrying work, decisions, reasons and corrections across AI conversations while keeping you in control. You need an AI assistant and a place you control to keep your continuity records. No programming or GitHub account is required.
+### Carry the work forward. Keep the human in control.
 
-## Start in three steps
-1. Give your AI [REPO_BOOT.md](REPO_BOOT.md) and [CAP_AI_GUIDE.md](CAP_AI_GUIDE.md). Ask it to guide you one step at a time.
-2. Choose a local folder or private repository as your **Continuity Home** (like an atlas of your work). Choose any repository name, record its exact locator, connect authorized read access to your AI and choose the sources and topics it may inspect. Keep sensitive originals outside Git by default.
-3. Say **CAP**. CAP prepares the ReFer, Evidence Map and TOKEN candidates and packages them into one portable candidate ZIP where file creation is supported. Review the candidates. Explicitly accept the specific handoff you want, then save the unchanged candidate and separate acceptance receipt in your chosen location. See [the handoff procedure](CAP_AI_GUIDE.md#consolidated-handoff).
+**Your history. Your knowledge. Your continuity. Your privacy.**
 
-In a new conversation, give the AI the guide, unchanged candidate ZIP (or manually saved files) and its separate acceptance receipt. Say **CAP** to invoke the receiving procedure, including actual read-only consultation of your configured Continuity Home and recovery of relevant previous conversation evidence where accessible. Within a long conversation, say **Remember** to create a visible cumulative checkpoint before context is lost. It does not replace CAP.
+[![Stage: Private Staging](https://img.shields.io/badge/stage-private%20staging-7851a9)](#what-is-included)
+[![Orientation](https://img.shields.io/badge/orientation-read%20first-0c8276)](REPO_BOOT.md)
+[![Human Approval](https://img.shields.io/badge/authority-human%20approval-245aa8)](#step-3-review-and-preserve)
+[![Guide: AI Guided](https://img.shields.io/badge/setup-AI%20guided-555555)](CAP_AI_GUIDE.md)
+[![Website](https://img.shields.io/badge/web-symbeyond.ai-1e2327)](https://symbeyond.ai)
 
-If history access is unavailable, provide selected exports; if file creation or repository access is unavailable, use complete copyable text and save it yourself. CAP cannot install a persistent command across providers by itself.
+**Discover → Consult → Verify → ReFer → Evidence Map → TOKEN → Continue**
 
-See [Continuity Home setup and consultation](CAP_AI_GUIDE.md#consult-your-continuity-home-on-every-cap-invocation). If access is unavailable, CAP reports the limitation and continues. The location is yours to name; no particular repository is required.
+*Context is not permission. A candidate is not an accepted fact.*
+
+</div>
+
+---
+
+## 🚀 Jump Right In
+
+**New to CAP? That's fine. You don't need to learn our architecture. Your AI guides you.**
+
+1. **Download [CAP_AI_GUIDE.md](CAP_AI_GUIDE.md).** (Open the guide, then download the raw file.)
+2. **Give it to your AI.** You can also give it this README and the existing [REPO_BOOT.md](REPO_BOOT.md) orientation, especially if your AI cannot open repository links.
+3. Ask:
+
+```text
+Help me build my CAP. Read the supplied guide and help me one step at a time.
+```
+
+Your AI starts by checking its actual capabilities, then helps you choose and set up a continuity home. It asks only for choices or actions it cannot make for you. You retain approval authority.
+
+> **Start with the guided method.** You need an AI and a place you control to save your work. No programming or GitHub account is required for this path. The full runnable installation is a separate package with its own construction and verification requirements; it is not included here or publicly distributed yet.
+
+---
+
+## Two words. Recoverable continuity.
+
+<table>
+<tr><td align="center" width="50%"><h3>🧭 Remember</h3><code>Remember</code><p>Preserve our progress within this conversation.</p></td><td align="center" width="50%"><h3>📦 CAP</h3><code>CAP</code><p>Carry our progress into the next conversation.</p></td></tr>
+</table>
+
+**Remember** produces a visible, cumulative checkpoint: what matters, why it matters, what changed, what is unresolved, and where to return. You can use it at any time. A useful habit is to check in around the first and second thirds of a long conversation, or whenever you reach an important decision. This is guidance, not a timer or automatic rule. It does not produce a successor TOKEN or grant write permission.
+
+**CAP** prepares the ReFer, Evidence Map and TOKEN candidates as one portable candidate ZIP where file creation is supported. No separate ZIP command. You review and explicitly accept the specific handoff, and keep its separate acceptance receipt. An explicit CAP in a receiving conversation instead reconciles the supplied accepted handoff; it does not automatically generate a successor.
+
+---
+
+## Build your house — the walkthrough
+
+**We provide the foundation. How you build your house is up to you and your AI.**
+
+[1. Set up](#step-1-choose-your-continuity-home) · [2. Make your first CAP](#step-2-make-your-first-cap) · [3. Review](#step-3-review-and-preserve) · [4. Continue](#step-4-continue-in-a-new-conversation)
+
+### Step 1: Choose your Continuity Home
+
+Ask your AI to help choose a local folder or a private repository that you control. You name it. Think of it as an atlas of your work, not a required repository name. If you choose GitHub, create or reuse your own private repository, with separate approval for any creation or writes. Keep sensitive originals outside Git by default.
+
+Your AI records the actual location and allowed scope, verifies an authorized read where possible, and explains anything it cannot access. It does not assume access to past conversations or private repositories. See the [starter](docs/bootstrap/ATLAS_STARTER.md) and [setup and consultation instructions](CAP_AI_GUIDE.md#consult-your-continuity-home-on-every-cap-invocation). If a location cannot be accessed, the guided method continues with disclosed limits and manual saving instructions.
+
+### Step 2: Make your first CAP
+
+Start with a small fictional project: an objective, its WHY, a decision that changes, and an unfinished next action. Say **Remember** during the conversation. Continue working, and say **Remember** again to see the cumulative checkpoint retain the earlier reasoning and the correction.
+
+When you want to carry the work forward, type:
+
+```text
+CAP
+```
+
+Your AI consults the configured home read-only, investigates authorized evidence, prepares the three distinct candidates and packages them into one ZIP where supported. Review its reading order, manifest, predecessor and stated coverage limits. If something is unavailable, CAP reports that rather than inventing missing history, files or hashes.
+
+### Step 3: Review and preserve
+
+Inspect the candidate outputs: ReFer (source-grounded recovery), Evidence Map (references, claims, conflicts and unknowns), and TOKEN (portable handoff). Correct unsupported claims. Explicitly accept only what you reviewed and keep the original candidate ZIP unchanged, with the separate acceptance receipt beside it. Save them in your chosen location; an optional transfer envelope can carry both unchanged. Acceptance is not permission to write to an external repository, publish or promote anything.
+
+See [Consolidated handoff](CAP_AI_GUIDE.md#consolidated-handoff). If file creation is not available, use the distinct copyable artifacts and manual saving instructions.
+
+### Step 4: Continue in a new conversation
+
+Give your AI the guide, the unchanged ZIP (or manually saved artifacts), and the separate acceptance receipt. Then say **CAP**. Uploading alone does not invoke the procedure.
+
+The AI checks available fingerprints and acceptance, consults your configured home read-only, recovers relevant accessible evidence, and explains the next safe action. Ask what the objective was, why the decision changed, and what remains open. Check its answers against the fictional project. If it misses or invents something, correct it and preserve that observation. This is a practical first handoff, not proof of universal reliability.
+
+---
+
+## Understand CAP
+
+| Component | What it does |
+|---|---|
+| Remember | Maintains cumulative context in an ongoing conversation. |
+| ReFer | Recovers objectives, reasons, corrections, relationships and next actions from available evidence. |
+| Evidence Map | Separates references, claims and interpretations, including gaps. Historically called the ATLAS artifact, not the storage location. |
+| TOKEN | Carries bounded continuity and predecessor references into another conversation. |
+| Continuity Home | Your chosen storage and map of evidence, consulted read-only on each explicit CAP invocation. |
+| Repository orientation | Explains this repository and its boundaries; it does not install software or grant access. See [REPO_BOOT.md](REPO_BOOT.md). |
+
+CAP coordinates these pieces. The full installation adds the local engine, a verified private atlas repository, a Continuity Home and construction gates. A chat-only fallback is not a complete installation. The guided method can work without that software; it must never claim that the full system has been installed.
 
 ## What is included
-This candidate contains the guided methodology only, not the experimental kernel or the ReBoot executable. See [limitations](LIMITATIONS.md), [privacy](PRIVACY.md), [contributing](CONTRIBUTING.md), and [security](SECURITY.md). Public FER reference: https://github.com/SYMBEYOND/SYMB-FER (external; not bundled).
 
-Your history. Your knowledge. Your continuity. Your privacy.
+**PRIVATE STAGING — documentation-first release.** Publication requires separate authorization. This candidate contains the guided methodology only, not the experimental kernel or the ReBoot executable. Existing ReBoot remains separate; [REPO_BOOT.md](REPO_BOOT.md) here is manually authored orientation, not an installed engine or a new ReBoot implementation.
 
+For an AI collaborator: [AI Help Guide](CAP_AI_GUIDE.md) · [starter](docs/bootstrap/ATLAS_STARTER.md) · [acceptance checklist](docs/bootstrap/ACCEPTANCE_CHECKLIST.md).
+
+If history access is unavailable, provide selected exports. If file creation or repository access is unavailable, use complete copyable text and save it yourself. CAP cannot install a persistent command across providers by itself. No automatic chat uploads, credentials in prompts, silent acceptance or universal memory claims. See [limitations](LIMITATIONS.md), [privacy](PRIVACY.md), [contributing](CONTRIBUTING.md), and [security](SECURITY.md).
+
+Public FER reference: https://github.com/SYMBEYOND/SYMB-FER (external; not bundled).
 
 ## License
 
@@ -28,3 +118,13 @@ The documentation and onboarding materials in this repository are licensed under
 Copyright © 2026 John Thomas DuCrest.
 
 Not licensed by this repository: the ReBoot engine, the CAP kernel, RCL components, pilot and evaluation materials, private agreements, and user records or third-party material.
+
+---
+
+<div align="center">
+
+**The chat ended. The work didn't.**
+
+🔺🤝💙
+
+</div>
