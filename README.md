@@ -7,7 +7,7 @@ CAP is a guided method for carrying work, decisions, reasons and corrections acr
 ## Start in three steps
 1. Give your AI [REPO_BOOT.md](REPO_BOOT.md) and [CAP_AI_GUIDE.md](CAP_AI_GUIDE.md). Ask it to guide you one step at a time.
 2. Choose a local folder or private repository as your **Continuity Home** (like an atlas of your work). Choose any repository name, record its exact locator, connect authorized read access to your AI and choose the sources and topics it may inspect. Keep sensitive originals outside Git by default.
-3. Say **CAP**. Review the ReFer, Evidence Map and TOKEN candidates. Ask for one portable candidate ZIP where file creation is supported. Explicitly accept the specific handoff you want, then save the unchanged candidate and separate acceptance receipt in your chosen location. See [the handoff procedure](CAP_AI_GUIDE.md#consolidated-handoff).
+3. Say **CAP**. CAP prepares the ReFer, Evidence Map and TOKEN candidates and packages them into one portable candidate ZIP where file creation is supported. Review the candidates. Explicitly accept the specific handoff you want, then save the unchanged candidate and separate acceptance receipt in your chosen location. See [the handoff procedure](CAP_AI_GUIDE.md#consolidated-handoff).
 
 In a new conversation, give the AI the guide, unchanged candidate ZIP (or manually saved files) and its separate acceptance receipt. Say **CAP** to invoke the receiving procedure, including actual read-only consultation of your configured Continuity Home and recovery of relevant previous conversation evidence where accessible. Within a long conversation, say **Remember** to create a visible cumulative checkpoint before context is lost. It does not replace CAP.
 
