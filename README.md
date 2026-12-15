@@ -6,7 +6,7 @@
 
 **Your history. Your knowledge. Your continuity. Your privacy.**
 
-[![Stage: Private Staging](https://img.shields.io/badge/stage-private%20staging-7851a9)](#what-is-included)
+[![Stage: Documentation Preview](https://img.shields.io/badge/stage-documentation%20preview-7851a9)](#what-is-included)
 [![Orientation](https://img.shields.io/badge/orientation-read%20first-0c8276)](REPO_BOOT.md)
 [![Human Approval](https://img.shields.io/badge/authority-human%20approval-245aa8)](#step-3-review-and-preserve)
 [![Guide: AI Guided](https://img.shields.io/badge/setup-AI%20guided-555555)](CAP_AI_GUIDE.md)
@@ -103,7 +103,7 @@ CAP coordinates these pieces. The full installation adds the local engine, a ver
 
 ## What is included
 
-**PRIVATE STAGING — documentation-first release.** Publication requires separate authorization. This candidate contains the guided methodology only, not the experimental kernel or the ReBoot executable. Existing ReBoot remains separate; [REPO_BOOT.md](REPO_BOOT.md) here is manually authored orientation, not an installed engine or a new ReBoot implementation.
+**Documentation-first preview.** This preview contains the guided methodology only, not the experimental kernel or the ReBoot executable. Existing ReBoot remains separate; [REPO_BOOT.md](REPO_BOOT.md) here is manually authored orientation, not an installed engine or a new ReBoot implementation.
 
 For an AI collaborator: [AI Help Guide](CAP_AI_GUIDE.md) · [starter](docs/bootstrap/ATLAS_STARTER.md) · [acceptance checklist](docs/bootstrap/ACCEPTANCE_CHECKLIST.md).
 

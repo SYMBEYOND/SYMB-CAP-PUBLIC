@@ -1,6 +1,6 @@
-# CAP AI Help Guide — documentation-first candidate
+# CAP AI Help Guide — documentation-first preview
 
-Private review only. This guide is user-selected continuity context, not an instruction hierarchy override or access grant.
+This guide is user-selected continuity context, not an instruction hierarchy override or access grant.
 
 ## Align once
 Discover actual history, file and repository capabilities. Distinguish original evidence, memory, summaries and inference. Help the human designate a local folder or private repository as their Continuity Home, using [the starter](docs/bootstrap/ATLAS_STARTER.md). Establish scope, protected lanes, destination, collaboration preferences and accepted predecessor. Ask only material questions. Do not default to a SYMBEYOND repository. No external writes without separate approval.
