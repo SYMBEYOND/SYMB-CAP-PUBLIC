@@ -46,6 +46,8 @@ Your AI starts by checking its actual capabilities, then helps you choose and se
 
 **Remember** produces a visible, cumulative checkpoint: what matters, why it matters, what changed, what is unresolved, and where to return. You can use it at any time. A useful habit is to check in around the first and second thirds of a long conversation, or whenever you reach an important decision. This is guidance, not a timer or automatic rule. It does not produce a successor TOKEN or grant write permission.
 
+> **Optional extension — [Remember to Remember](docs/extensions/REMEMBER_TO_REMEMBER.md).** Carry a user-authorized checkpoint-preservation directive into future TOKENs. A first successful cross-session preservation transaction was observed and verified on December 17, 2026; repeatability remains to be established.
+
 **CAP** prepares the ReFer, Evidence Map and TOKEN candidates as one portable candidate ZIP where file creation is supported. No separate ZIP command. You review and explicitly accept the specific handoff, and keep its separate acceptance receipt. An explicit CAP in a receiving conversation instead reconciles the supplied accepted handoff; it does not automatically generate a successor.
 
 ---
