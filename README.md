@@ -44,9 +44,9 @@ Your AI starts by checking its actual capabilities, then helps you choose and se
 <tr><td align="center" width="50%"><h3>🧭 Remember</h3><code>Remember</code><p>Preserve our progress within this conversation.</p></td><td align="center" width="50%"><h3>📦 CAP</h3><code>CAP</code><p>Carry our progress into the next conversation.</p></td></tr>
 </table>
 
-**Remember** produces a visible, cumulative checkpoint: what matters, why it matters, what changed, what is unresolved, and where to return. You can use it at any time. A useful habit is to check in around the first and second thirds of a long conversation, or whenever you reach an important decision. This is guidance, not a timer or automatic rule. It does not produce a successor TOKEN or grant write permission.
+**Remember** produces a visible, cumulative checkpoint: what matters, why it matters, what changed, what is unresolved, and where to return. You can use it at any time. A useful habit is to check in around the first and second thirds of a long conversation, or whenever you reach an important decision. This is guidance, not a timer or automatic rule. It does not produce a successor TOKEN or by itself grant write permission.
 
-> **Optional extension — [Remember to Remember](docs/extensions/REMEMBER_TO_REMEMBER.md).** Carry a user-authorized checkpoint-preservation directive into future TOKENs. A first successful cross-session preservation transaction was observed and verified on December 17, 2026; repeatability remains to be established.
+**Remember to Remember** is part of the guided method: the AI carries the checkpoint-preservation procedure into successor TOKENs and, on a direct Remember invocation, saves and verifies checkpoints in your chosen location when explicitly authorized. No additional installation or command is needed. External write permission remains a separate, revocable choice. See the [development history](docs/extensions/REMEMBER_TO_REMEMBER.md).
 
 **CAP** prepares the ReFer, Evidence Map and TOKEN candidates as one portable candidate ZIP where file creation is supported. No separate ZIP command. You review and explicitly accept the specific handoff, and keep its separate acceptance receipt. An explicit CAP in a receiving conversation instead reconciles the supplied accepted handoff; it does not automatically generate a successor.
 
@@ -62,7 +62,7 @@ Your AI starts by checking its actual capabilities, then helps you choose and se
 
 Ask your AI to help choose a local folder or a private repository that you control. You name it. Think of it as an atlas of your work, not a required repository name. If you choose GitHub, create or reuse your own private repository, with separate approval for any creation or writes. Keep sensitive originals outside Git by default.
 
-Your AI records the actual location and allowed scope, verifies an authorized read where possible, and explains anything it cannot access. It does not assume access to past conversations or private repositories. See the [starter](docs/bootstrap/ATLAS_STARTER.md) and [setup and consultation instructions](CAP_AI_GUIDE.md#consult-your-continuity-home-on-every-cap-invocation). If a location cannot be accessed, the guided method continues with disclosed limits and manual saving instructions.
+Your AI records the actual location and allowed scope, verifies an authorized read where possible, and explains anything it cannot access. It also helps you choose whether to authorize checkpoint preservation there; without permission, Remember remains a visible checkpoint with a manual saving path. It does not assume access to past conversations or private repositories. See the [starter](docs/bootstrap/ATLAS_STARTER.md) and [setup and consultation instructions](CAP_AI_GUIDE.md#consult-your-continuity-home-on-every-cap-invocation). If a location cannot be accessed, the guided method continues with disclosed limits and manual saving instructions.
 
 ### Step 2: Make your first CAP
 
@@ -86,7 +86,7 @@ See [Consolidated handoff](CAP_AI_GUIDE.md#consolidated-handoff). If file creati
 
 Give your AI the guide, the unchanged ZIP (or manually saved artifacts), and the separate acceptance receipt. Then say **CAP**. Uploading alone does not invoke the procedure.
 
-The AI checks available fingerprints and acceptance, consults your configured home read-only, recovers relevant accessible evidence, and explains the next safe action. Ask what the objective was, why the decision changed, and what remains open. Check its answers against the fictional project. If it misses or invents something, correct it and preserve that observation. This is a practical first handoff, not proof of universal reliability.
+The AI checks available fingerprints and acceptance, consults your configured home read-only, actually attempts to recover the originating conversation through authorized capabilities, reconciles the evidence, and explains the next safe action. It reports FULL, PARTIAL or UNAVAILABLE conversation coverage; NOT_ATTEMPTED is a failed reception gate, not successful recovery. Ask what the objective was, why the decision changed, and what remains open. Check its answers against the fictional project. If it misses or invents something, correct it and preserve that observation. This is a practical first handoff, not proof of universal reliability.
 
 ---
 
@@ -94,7 +94,7 @@ The AI checks available fingerprints and acceptance, consults your configured ho
 
 | Component | What it does |
 |---|---|
-| Remember | Maintains cumulative context in an ongoing conversation. |
+| Remember | Maintains cumulative context, preserving checkpoints when explicitly configured and authorized. |
 | ReFer | Recovers objectives, reasons, corrections, relationships and next actions from available evidence. |
 | Evidence Map | Separates references, claims and interpretations, including gaps. Historically called the ATLAS artifact, not the storage location. |
 | TOKEN | Carries bounded continuity and predecessor references into another conversation. |
