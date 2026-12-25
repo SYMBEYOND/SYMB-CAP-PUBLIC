@@ -48,6 +48,8 @@ Your AI starts by checking its actual capabilities, then helps you choose and se
 
 **Remember to Remember** is part of the guided method: the AI carries the checkpoint-preservation procedure into successor TOKENs and, on a direct Remember invocation, saves and verifies checkpoints in your chosen location when explicitly authorized. No additional installation or command is needed. External write permission remains a separate, revocable choice. See the [development history](docs/extensions/REMEMBER_TO_REMEMBER.md).
 
+When an accepted, user-specific TOKEN supplies a complete Remember directive, that exact configuration governs the user's preservation workflow. A host platform's Memory feature, including ChatGPT Memory, is separate and does not complete the SYMB-CAP Remember transaction.
+
 **CAP** prepares the ReFer, Evidence Map and TOKEN candidates as one portable candidate ZIP where file creation is supported. No separate ZIP command. You review and explicitly accept the specific handoff, and keep its separate acceptance receipt. An explicit CAP in a receiving conversation instead reconciles the supplied accepted handoff; it does not automatically generate a successor.
 
 ---
