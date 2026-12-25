@@ -11,6 +11,10 @@ The original extension documented a user-controlled persistence procedure, now p
 
 The complete [Remember to Remember procedure](../../CAP_AI_GUIDE.md#remember-to-remember--integrated-checkpoint-preservation) is now integrated directly into the standard CAP AI guide. Use it as part of normal setup, without a separate extension or installation. The human's permission for external preservation remains separate, explicit and revocable. The historical development observation below is retained unchanged.
 
+### Portable TOKEN directive
+
+Compatibility anchor retained for older links to `#portable-token-directive`. The operative portable procedure now lives in the [integrated CAP AI guide](../../CAP_AI_GUIDE.md#user-specific-directive-precedence) and its [checkpoint-preservation section](../../CAP_AI_GUIDE.md#remember-to-remember--integrated-checkpoint-preservation). When an accepted user-specific TOKEN supplies a complete directive, carry and follow that directive unchanged; do not replace it with this public generic documentation. Never publish populated private destinations, scopes or user records here.
+
 ## Development observation — December 17, 2026
 
 In one actual ChatGPT-to-ChatGPT continuation, the author carried an accepted conversational CAP handoff containing the full private directive into another conversation. A subsequent standalone Remember invocation produced a cumulative successor, saved a copy in the user's file store, and appended the same artifact and its manifest record to the already authorized private repository branch.
