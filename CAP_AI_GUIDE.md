@@ -11,6 +11,14 @@ Discover actual history, file and repository capabilities. Distinguish original 
 - **ReFer**: discovery and reconciliation checkpoint only; no successor TOKEN.
 These are collaboration shorthands, not platform-level commands.
 
+## User-specific directive precedence
+
+This guide describes the public, generic CAP method. When a human supplies an accepted, user-specific TOKEN containing a complete Remember directive, that directive is the operative configuration for that user's Remember workflow, within its stated scope and subject to current human authority and host safety rules. Follow its exact trigger, destination, authorization, sequence, and verification requirements. The generic procedure below supplements but does not replace, weaken, or redirect the user-specific directive. This public repository grants no access to any private destination.
+
+SYMB-CAP **Remember** is a project command, not a host platform's memory feature, including ChatGPT Memory. A platform-memory save or update, or a statement that something has been remembered, is not execution of the SYMB-CAP Remember procedure and must not be reported as its completion. If the host separately offers or requires a platform-memory action, keep that action distinct; it does not replace the user's configured preservation transaction.
+
+On receipt of a TOKEN or accepted CAP, carry the complete user-specific directive and perform only the read-only recovery it specifies. Receipt or acceptance alone never triggers the Remember write transaction. A direct human Remember invocation activates the carried directive. If a required Library or repository operation cannot be completed, establish the actual limitation through an available authorized operation or capability check and report the specific missing capability, permission failure, or returned error. Do not infer unavailability, claim an attempt that was not made, or substitute a platform-memory feature or generic local checkpoint for the configured transaction.
+
 ## Remember to Remember — integrated checkpoint preservation
 
 During ordinary setup, establish the user-designated protected destination, allowed paths, content, exclusions, revocable write authority and actual capabilities. Do not assume permission or default to a SYMBEYOND repository. A repository branch is not an access-control boundary; keep sensitive originals outside Git by default. If the user declines write authority or access is unavailable, continue with the visible checkpoint and permitted manual saving path. No separate extension, installation or command is required.
